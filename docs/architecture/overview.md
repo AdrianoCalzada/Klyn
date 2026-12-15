@@ -3,6 +3,10 @@
 **Status:** Proposed  
 **Scope:** First web release and the seams needed for later Open Finance integration
 
+## First-slice implementation note
+
+The current code implements the manual-finance slice with unversioned `/api/...` routes; the `/api/v1` outline below remains the target contract for subsequent work. It includes session-based dev login (`/api/dev/login`, `/api/me`), a one-member personal household, BRL accounts, seeded categories, income/expense transactions, monthly dashboard totals, household-scoped queries, Flyway migrations, generated OpenAPI, and pt-BR PWA states. Real OIDC, transfers, running account balances, budgets, cards, reports, invitations, audit events, and Open Finance remain deferred.
+
 ## System shape
 
 ```mermaid
