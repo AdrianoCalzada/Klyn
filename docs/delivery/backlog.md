@@ -45,6 +45,19 @@ Order is dependency-aware. Each epic should have a demonstrable vertical outcome
 - [ ] Add data export request flow and deletion workflow design.
 - [ ] Document data retention and complete privacy/legal review before production data.
 
+## Current sprint — Trusted manual ledger
+
+The first slice proved the end-to-end path. The next sprint makes that path trustworthy after the first write by expanding the ledger while keeping every headline number derived and traceable. The detailed plan, self-grill decisions, task split, and acceptance evidence live in [Sprint 02 — Trusted manual ledger](sprint-02-trusted-ledger.md).
+
+Priority order:
+
+1. Transaction list plus income/expense create, edit, and delete.
+2. Ledger-derived running account balances and dashboard reconciliation.
+3. Household authorization, decimal/date validation, idempotent writes, and responsive failure states.
+4. Filters and pagination needed to find a record without adding unrelated modules.
+
+Deferred for this sprint: transfers, card semantics, budgets, reports, exports, invitations, real OIDC provider wiring, and Open Finance.
+
 ## Phase 2 — Banking automation
 
 - [ ] Compare current Brazilian Open Finance provider coverage, contracts, security posture, and pricing.

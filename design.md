@@ -42,6 +42,17 @@ This slice intentionally defers bank integrations, recurring rules, authenticati
 - Dockerized local and deployment workflows.
 - Modular monolith until product usage proves that a different boundary is needed.
 
+## Next sprint direction
+
+Sprint 02 is **Trusted manual ledger**. The outcome is that a person can inspect and correct the records created in the first slice without losing trust in the numbers:
+
+- Add income and expense records, then edit or delete them from a transaction view.
+- Show each manual account's running balance from its opening balance and recorded movements.
+- Recompute dashboard monthly net and category totals from the ledger, with drill-down to the composing transactions.
+- Preserve decimal-string money, `America/Sao_Paulo` financial dates, household authorization, and responsive pt-BR/BRL states.
+
+The sprint explicitly defers transfers, card statement semantics, budgets, reports, sharing invitations, and real OIDC provider wiring. See [Sprint 02 — Trusted manual ledger](docs/delivery/sprint-02-trusted-ledger.md) for the ordered backlog and acceptance evidence.
+
 ## Confirmed product decisions
 
 1. The first increment is a real manual account and expense flow, not a seeded dashboard-only demo.
