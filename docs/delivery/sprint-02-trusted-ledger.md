@@ -1,5 +1,7 @@
 # Sprint 02 — Trusted manual ledger
 
+Implementation specification: [Sprint 02 specification — Trusted manual ledger](../specs/sprint-02-trusted-manual-ledger.md). Public execution tickets are linked there.
+
 ## Sprint goal
 
 After recording a first movement, a person can inspect and correct their manual ledger and trust that account balances and monthly dashboard numbers reconcile to the underlying records.
