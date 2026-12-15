@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: klyn-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/klyn}
+    username: ${DB_USER:klyn}
+    password: ${DB_PASSWORD:klyn}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+  jackson:
+    time-zone: UTC
+
+server:
+  port: ${PORT:8080}
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        same-site: lax
+        name: KLYN_SESSION
+
+klyn:
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}
+  dev-auth:
+    enabled: ${DEV_AUTH_ENABLED:true}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui

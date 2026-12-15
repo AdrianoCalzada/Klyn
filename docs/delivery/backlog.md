@@ -6,26 +6,26 @@ Order is dependency-aware. Each epic should have a demonstrable vertical outcome
 
 - [ ] Validate first audience and interview questions.
 - [ ] Confirm solo/team capacity, target launch window, hosting budget, and expected pilot size.
-- [ ] Choose repository layout and CI conventions.
-- [ ] Define UI design tokens, Portuguese terminology, and responsive navigation.
-- [ ] Add PWA manifest, app icons, installability checks, and a service worker limited to static assets.
-- [ ] Add offline/error states; keep financial records out of persistent client caches in the MVP.
-- [ ] Set up frontend, Spring Boot API, PostgreSQL, Docker Compose, and Flyway baseline.
-- [ ] Define API error format, OpenAPI generation, lint/format rules, and secret handling.
+- [x] Choose repository layout and CI conventions.
+- [x] Define UI design tokens, Portuguese terminology, and responsive navigation.
+- [x] Add PWA manifest, app icons, installability checks, and a service worker limited to static assets.
+- [x] Add offline/error states; keep financial records out of persistent client caches in the MVP.
+- [x] Set up frontend, Spring Boot API, PostgreSQL, Docker Compose, and Flyway baseline.
+- [x] Define API error format, OpenAPI generation, lint/format rules, and secret handling.
 
 ## Phase 1 — Manual finance MVP
 
 ### Identity and ownership
 
 - [ ] Configure OIDC login, recovery, and local development identity.
-- [ ] Create user profile and personal household on first sign-in.
+- [x] Create user profile and personal household on first sign-in.
 - [ ] Add household-scoped authorization and audit events.
 - [ ] Add optional invitation flow with owner/member roles and revocation.
 
 ### Ledger
 
-- [ ] Add account model and CRUD/archive endpoints.
-- [ ] Seed Brazilian categories and support household categories.
+- [x] Add account model and create/list endpoints (edit/archive deferred).
+- [x] Seed Brazilian categories (household categories deferred).
 - [ ] Add income/expense CRUD and transaction filters/pagination.
 - [ ] Add atomic transfer representation and transfer invariants.
 - [ ] Implement account balances from opening balance and transaction movements.
@@ -34,9 +34,9 @@ Order is dependency-aware. Each epic should have a demonstrable vertical outcome
 ### Planning and insights
 
 - [ ] Add monthly category budgets.
-- [ ] Implement dashboard queries for month totals, balances, categories, and recent activity.
+- [x] Implement dashboard queries for month totals, net balance, categories, and recent activity.
 - [ ] Implement spending reports and CSV export with scope enforcement.
-- [ ] Build dashboard, budgets, and reports pages with empty/loading/error states.
+- [x] Build dashboard, accounts, and add-expense pages with empty/loading/error states (budgets/reports deferred).
 
 ### Credit cards and privacy
 
@@ -73,4 +73,15 @@ Order is dependency-aware. Each epic should have a demonstrable vertical outcome
 
 ## First vertical slice
 
-Build one complete flow first: sign in → create personal financial space → add one manual account → add an expense → see updated account balance and monthly dashboard total. This validates the key ownership, money, persistence, and UI boundaries before adding secondary modules.
+Build one complete flow first: sign in → create personal financial space → add one manual account → add an expense → see updated monthly dashboard totals. This validates the key ownership, money, persistence, and UI boundaries before adding secondary modules.
+
+### Delivered
+
+- Session-based local dev identity with server-side household resolution.
+- One BRL manual account create/list flow, seeded categories, and expense create flow.
+- Explicit `YYYY-MM` dashboard with income, expense, monthly net balance, category breakdown, and transaction trace.
+- Household-scoped API integration tests, Vitest unit tests, Playwright e2e at 360/768/1440, CI workflow, Docker Compose runtime, and committed OpenAPI.
+
+### Deferred
+
+Real OIDC, audit events, invitations, account edit/archive, transaction edit/delete/filter pagination, account running balance, transfers, budgets, cards, reports, exports, notifications, imports, and Open Finance.

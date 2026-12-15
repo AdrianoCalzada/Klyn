@@ -1,2 +1,27 @@
+# OS
 .DS_Store
-.codex/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java
+api/target/
+*.log
+
+# Node
+web/node_modules/
+web/dist/
+web/.vite/
+web/playwright-report/
+web/test-results/
+web/*.tsbuildinfo
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Test evidence temp
+/tmp/
